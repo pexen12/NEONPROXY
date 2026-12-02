@@ -76,7 +76,7 @@ Use it only with proxies you're allowed to use, and respect the terms of the sou
 
 ## 📜 License
 
-MIT. Add a `LICENSE` file to the repo root.
+MIT.
 
 <div align="center">
 
